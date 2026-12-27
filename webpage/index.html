@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky Hopper: a typing game</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Sky Hopper</h1>
+    <nav id="levels" aria-label="Choose a level"></nav>
+    <div id="stage">
+      <svg id="hero" viewBox="0 0 40 56" aria-label="your hopper">
+        <circle cx="20" cy="12" r="11" fill="#ffd2a6"/>
+        <circle cx="16" cy="11" r="2"/><circle cx="24" cy="11" r="2"/>
+        <path d="M15 16q5 4 10 0" fill="none" stroke="#000" stroke-width="1.5"/>
+        <rect x="10" y="23" width="20" height="20" rx="7" fill="#e8483f"/>
+        <path d="M15 42v11M25 42v11" stroke="#27356b" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <p id="target" aria-live="polite"></p>
+    <input id="typing" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type here">
+    <p id="status"></p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
